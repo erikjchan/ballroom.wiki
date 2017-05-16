@@ -1,0 +1,1 @@
+The web pages are implemented in ReactJS.
